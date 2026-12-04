@@ -1,5 +1,10 @@
 {
- "assets": {},
+ "assets": {
+  "planetary-textures-2048x1024": "16d6ba5ea929c44cb01f0646a81331bd57c9c8e7",
+  "protruded-metallic-texture": "416f784710c70ebc278d3f7e5be642317d2163c1",
+  "real-marble-textures-collection-set-1": "64a94242406185394d315eca1d704cd5555ee9bd",
+  "real-marble-textures-collection-set-3-part-1": "dd7eaec874f4193940dc15bfe57492d1e24c9706"
+ },
  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
  "site": "https://opengameart.org",
  "source": "opengameart",
